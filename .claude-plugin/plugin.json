@@ -1,7 +1,7 @@
 {
   "name": "makebox-etsy",
   "displayName": "MakeBox for Etsy",
-  "version": "0.3.12",
+  "version": "0.3.13",
   "description": "Etsy SEO, listing creation, keyword research and shop management for Etsy sellers. Works with a MakeBox account; your Etsy shop is connected in MakeBox, never through this plugin.",
   "author": {
     "name": "MakeBox AI"
