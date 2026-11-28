@@ -12,6 +12,8 @@ The remote server in `.mcp.json` supplies the current tool catalogue. Start with
 | Existing media | `etsy_upload_listing_image`, `etsy_upload_listing_file`, `etsy_upload_listing_video`; read back | `get_upload_link` supplies owned assets; library/media convenience tools remain available |
 | Shipping, returns, sections and processing | Corresponding `etsy_*` read/create/update/delete methods | Existing shop setup helpers can be used when their scope matches |
 | Orders and financial records | Corresponding live receipts, transactions, payments and ledger reads | `list_orders`, `get_order`, `get_shop_stats` offer summaries |
+| Reviews and follow-ups | `etsy_get_reviews_by_shop`, `etsy_get_reviews_by_listing` (read only; no reply method) | `draft_review_reply` (brand-voice draft, allowance), `list_followups`, `mark_followup` (MakeBox list only; seller sends on Etsy) |
+| Shop landscape | — | `explore_shop_categories`, `top_shops_in_category`, `analyze_shop`, `find_shops_in_my_niche` |
 | Public Etsy market data | Public `etsy_*` listing/shop/review/taxonomy reads | Keyword database and niche-analysis tools add MakeBox-specific estimates and quotas |
 | Internal bulk AI generation | Not required for a chat-authored batch | `quote_bulk_seo` → approved `start_bulk_seo` → `get_bulk_seo_job` → review → approved `push_bulk_seo_job` |
 

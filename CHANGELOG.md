@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.14 — candidate
+
+- Reviews: read shop reviews and draft replies (offline or with `draft_review_reply` in the shop's brand voice); MakeBox never posts a reply, the seller replies on Etsy.
+- Buyer follow-ups: `list_followups` gives the messages due per order stage with filled templates and the Etsy order link; `mark_followup` records sent/skipped after the seller sends on Etsy. Never guess a missing template variable.
+- Shop landscape: `explore_shop_categories` and `top_shops_in_category`, with MakeBox estimates labelled as estimates.
+- No change to the MCP connection, scripts or hooks.
+
 ## 0.3.13 — candidate
 
 - Directory package with no image files, like the approved 0.3.10 and 0.3.11 builds: the plugin icon file is removed, and no file in the package names an image. The listing icon is managed in the directory portal.
