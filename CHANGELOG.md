@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.15 — candidate
+
+- Sign-in is no longer silent: when MakeBox is not connected, the first reply says so and gives the exact path for the client — in Codex Settings → Plugins → MCPs → `makebox` → Authenticate (Codex shows an unsigned server only as "Startup failed · Tools unavailable"); in Claude Customize → Connectors → MakeBox → Connect.
+- The connector guide link is the public page https://makebox.ai/etsy-mcp#connect instead of a page behind the MakeBox login.
+- Manifest description and README name the sign-in step.
+- No change to the MCP connection, scripts or hooks.
+
 ## 0.3.14 — candidate
 
 - Reviews: read shop reviews and draft replies (offline or with `draft_review_reply` in the shop's brand voice); MakeBox never posts a reply, the seller replies on Etsy.
